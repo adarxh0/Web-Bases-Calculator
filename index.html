@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        div{
+            border: 3px solid purple;
+            position:absolute;
+            padding: 15px;
+            
+        }
+        button{
+            width: 50px;
+            height: 50px;
+        }
+        textarea{
+            width: 97%;
+            height: 50px;
+            text-align: center;
+            outline: 4px solid grey;
+        }
+        h3{
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div>
+        <h3>Web Calculator</h3>
+        <table>
+            <tr>
+                <textarea>
+                    0
+                </textarea>
+            </tr>
+            <tr>
+                <td><button>7</button></td>
+                <td><button>8</button></td>
+                <td><button>9</button></td>
+                <td><button>^</button></td>
+                <td><button>%</button></td>
+            </tr>
+            <tr>
+                <td><button>4</button></td>
+                <td><button>5</button></td>
+                <td><button>6</button></td>
+                <td><button style="background-color: gainsboro;" onclick="">*</button></td>
+                <td><button style="background-color: gainsboro;" onclick="">/</button></td>
+            </tr>
+            <tr>
+                <td><button>1</button></td>
+                <td><button>2</button></td>
+                <td><button>3</button></td>
+                <td><button style="background-color: gainsboro;" onclick="">-</button></td>
+                <td rowspan="2" style="height: 100px; background-color: aqua;"><button onclick="">=</button></td>
+            </tr>
+            <tr>
+                <td><button style="background-color: burlywood;" onclick="">C</button></td>
+                <td><button>0</button></td>
+                <td><button>.</button></td>
+                <td><button style="background-color: gainsboro;" onclick="">+</button></td>
+                
+            </tr>
+           
+        </table>
+    </div>
+
+
+    <script src="script.js"></script>
+
+    
+</body>
+</html>
